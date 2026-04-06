@@ -1,0 +1,7 @@
+{
+  "name": "Shroom Agritech",
+  "description": "Premium White Button Mushroom Production and Agritech Excellence in Jalaun, UP.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

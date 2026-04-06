@@ -1,0 +1,35 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Work+Sans:wght@300;400;500;600&display=swap');
+
+@theme {
+  --font-headline: "Manrope", sans-serif;
+  --font-body: "Work Sans", sans-serif;
+
+  --color-primary: #724c1f;
+  --color-primary-container: #8d6435;
+  --color-on-primary-container: #ffecdb;
+  --color-secondary: #765841;
+  --color-background: #faf9f6;
+  --color-surface: #faf9f6;
+  --color-surface-container-low: #f4f3f1;
+  --color-surface-container: #efeeeb;
+  --color-surface-container-high: #e9e8e5;
+  --color-surface-container-highest: #e3e2e0;
+  --color-on-surface: #1a1c1a;
+  --color-on-surface-variant: #50453a;
+  --color-outline-variant: #d4c4b6;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-on-surface font-body antialiased;
+  }
+}
+
+.organic-gradient {
+  background: linear-gradient(135deg, #724c1f 0%, #8d6435 100%);
+}
+
+.glass-nav {
+  @apply bg-stone-50/80 backdrop-blur-xl shadow-sm;
+}
